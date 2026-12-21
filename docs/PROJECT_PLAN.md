@@ -239,3 +239,13 @@ My-Lib/
 - [ ] Price Checker Worker terjadwal → update `wishlist_links` & `price_history`
 - [ ] Grafik riwayat harga (`fl_chart`)
 - [ ] Push notification Android (FCM) + notifikasi desktop Windows
+
+---
+
+## 9. Catatan Fitur Masa Depan (Post-MVP Backlog)
+
+Rincian lengkap tersimpan di [`docs/FUTURE_FEATURES.md`](FUTURE_FEATURES.md):
+- **Filter lanjutan buku** (multi-filter penulis, penerbit, genre, bahasa, tahun, format, rak, rating, preset filter)
+- **Libraries per jenis buku** (`Comic`, `Textbook`, `Buku`, dll. dengan tampilan & field spesifik)
+- **Collection ala Steam** (manual & dynamic/smart collections, 1 buku multi-koleksi, mosaic cover)
+- **Reading Statistics, History & Rating lanjutan** (log sesi baca, heatmap/streak, distribusi rating, *Year-in-Review*)
