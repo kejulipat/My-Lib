@@ -1,0 +1,42 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+*.iml
+.idea/
+.vscode/
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# Android / Windows artifacts
+*.apk
+*.aab
+*.exe
+*.msix
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Python (price-worker)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
